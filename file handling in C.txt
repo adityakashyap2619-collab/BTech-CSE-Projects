@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main(){
+    FILE *f;
+ f = fopen("student.txt", "w");
+
+    fprintf(f, "Name: Rahul\n");
+    fprintf(f, "Roll No: 101\n");
+    fprintf(f, "Course: CSE\n");
+
+    fclose(f);
+
+    printf("File created successfully");
+
+    return 0;
+}
